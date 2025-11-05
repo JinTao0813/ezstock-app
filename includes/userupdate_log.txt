@@ -1,0 +1,268 @@
+Array
+(
+    [users_id] => 1
+    [username] => JpeX
+    [user_type] => 
+    [action] => update
+)
+
+Array
+(
+    [pwd] => 
+    [new_upwd] => Array
+        (
+            [0] => 
+        )
+
+    [users_id] => 
+    [username] => 
+    [user_type] => 
+)
+
+Array
+(
+    [users_id] => 1
+    [username] => JpEx
+    [user_type] => 
+    [action] => update
+)
+
+Array
+(
+    [pwd] => 
+    [new_upwd] => Array
+        (
+            [0] => 
+        )
+
+    [users_id] => 
+    [username] => 
+    [user_type] => 
+)
+
+Array
+(
+    [pwd] => 
+    [new_upwd] => Array
+        (
+            [0] => 
+        )
+
+    [users_id] => 
+    [username] => 
+    [user_type] => 
+)
+
+Array
+(
+    [users_id] => 1
+    [username] => Jp
+    [user_type] => 
+    [action] => update
+)
+
+Array
+(
+    [pwd] => 
+    [new_upwd] => Array
+        (
+            [0] => 
+        )
+
+    [users_id] => 
+    [username] => 
+    [user_type] => 
+)
+
+Array
+(
+    [users_id] => 1
+    [username] => JpEx
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 1
+    [username] => JpEx
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [pwd] => 
+    [new_upwd] => Array
+        (
+            [0] => 1414
+        )
+
+    [users_id] => 
+    [username] => 
+    [user_type] => 
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [pwd] => 
+    [new_upwd] => Array
+        (
+            [0] => 1414
+        )
+
+    [users_id] => 
+    [username] => 
+    [user_type] => 
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpeX
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => 1414
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => 1414
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpeX
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [new_pwd] => 1414
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpeX
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [new_pwd] => 5555
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpeX
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [new_pwd] => 
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [new_pwd] => 
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [new_pwd] => 
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [new_pwd] => 1414
+    [user_type] => admin
+    [action] => update
+)
+
+Array
+(
+    [users_id] => 
+    [username] => JpEx
+    [pwd] => $2y$10$ABhnjPhY5FJwKQiGVAQVPec7nA2jKwpe6t587jS2i4NfmDHWHRiZm
+    [new_pwd] => 1414
+    [user_type] => admin
+    [action] => update
+)
+
