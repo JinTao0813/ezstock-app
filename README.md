@@ -8,6 +8,8 @@ A comprehensive web-based inventory management system designed for small busines
 
 EzStock is a full-featured inventory management solution originally built for a small printing business but adaptable for any small business requiring warehouse stock tracking. The system provides complete CRUD (Create, Read, Update, Delete) functionality for all data types, along with advanced sales and expense data visualization capabilities.
 
+This project was developed as part of my Final Year Project (FYP) for the Diploma in Information Technology program. It demonstrates practical application of web development concepts including database integration, backend logic in PHP, and frontend design using HTML, CSS, and JavaScript.
+
 ## ✨ Key Features
 
 - **Product Management** - Add, edit, delete, and track product inventory
@@ -201,3 +203,4 @@ ezstock-app/
 - Ensure Chart.js is loaded (check browser console for errors)
 - Verify sales data exists in the database
 - Check JavaScript console for any errors
+
